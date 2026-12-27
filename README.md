@@ -502,6 +502,7 @@ This repository contains my personal solutions to LeetCode problems, written in 
 | [3870-count-commas-in-range](https://github.com/suman319dega/Leetcode/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/suman319dega/Leetcode/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/suman319dega/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/suman319dega/Leetcode/tree/master/3894-traffic-signal-color) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/suman319dega/Leetcode/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 ## Recursion
 |  |
@@ -698,6 +699,7 @@ This repository contains my personal solutions to LeetCode problems, written in 
 | [3498-reverse-degree-of-a-string](https://github.com/suman319dega/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3768-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/suman319dega/Leetcode/tree/master/3768-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/suman319dega/Leetcode/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
+| [3894-traffic-signal-color](https://github.com/suman319dega/Leetcode/tree/master/3894-traffic-signal-color) |
 | [3921-score-validator](https://github.com/suman319dega/Leetcode/tree/master/3921-score-validator) |
 | [3925-concatenate-array-with-reverse](https://github.com/suman319dega/Leetcode/tree/master/3925-concatenate-array-with-reverse) |
 ## Binary Search
@@ -978,6 +980,7 @@ This repository contains my personal solutions to LeetCode problems, written in 
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/suman319dega/Leetcode/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/suman319dega/Leetcode/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 | [3884-first-matching-character-from-both-ends](https://github.com/suman319dega/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/suman319dega/Leetcode/tree/master/3894-traffic-signal-color) |
 | [3921-score-validator](https://github.com/suman319dega/Leetcode/tree/master/3921-score-validator) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/suman319dega/Leetcode/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 ## Heap (Priority Queue)
